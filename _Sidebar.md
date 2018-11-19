@@ -8,6 +8,7 @@
 - [Sprints](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sprints)
 - [Zeitstrahl](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
 - [Hardwareliste](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardwareliste)
+- [Systemdiagramm](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Systemdiagramm)
 
 **Rechercheergebnisse**
 - [MIDI](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MIDI-Basics)
