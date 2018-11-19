@@ -1,5 +1,5 @@
 
-- "Home":https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki
+- [Home](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki)
 
 **Basics**
-- "Ziel":https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel
+- [Ziel]("Ziel":https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
