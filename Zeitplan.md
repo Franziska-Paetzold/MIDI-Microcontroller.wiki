@@ -8,6 +8,7 @@ Legende:
 - Gelb = Halber Tag (bis zu 3h)
 - Grün = Ganzer Tag
 - Grau = Keine Zeit 
+- Lila = Sprintende
 - Weiß = noch nicht geplant
 
 ![Zeitplan 18/19](https://user-images.githubusercontent.com/22836416/48732109-03769d00-ec3f-11e8-8d03-8fa77fe35345.png)
