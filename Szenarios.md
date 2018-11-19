@@ -1,7 +1,24 @@
 # Worst Case
+- [ ] Hardware: drei verschiedene Sensoren, die über die Hand gesteuert werden 
+- [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
+- [ ] Software: Skript, dass die Kommunikation zwischen Hardware and MIDI ermöglicht
 
-
-# Best Case
+# Better/ Best Case
+- [ ] Recherche, welche Sensoren eignen sich am besten um dem Vorbild möglichst nahe zu kommen
+- [ ] min. zwei tastenartige Gebilde
+--> Skalierung spielt keine Rolle
+- [ ] monophon
+- [ ] Werte können auf drei Achsen ausgelesen werden
+* [ ] x - mindestens ein Wert pro "Taste"
+* [ ] y - mindestens drei Werte pro "Taste"
+* [ ] z - mindestens ein Wert pro "Taste"
+- [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
+- [ ] Software: Skript, dass die Kommunikation zwischen Hardware and MIDI ermöglicht
+- [ ] "Hülle" für den Controller
 
 
 # Future Vision
+- acht (diatonisch) bis zwölf (chromatisch) tastenartige Gebilde 
+--> auf zwei bis drei Zentimeter skaliert
+- auf allen Achsen sind mehrere Werte auslesbar
+- polyphon
