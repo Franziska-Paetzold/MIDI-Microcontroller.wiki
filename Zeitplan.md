@@ -1,5 +1,5 @@
 Planung der Spints des gesamten Projekts:
-https://trello.com/b/2OVBGc9w/franzis-orientierungsprojekt
+https://github.com/Franziska-Paetzold/Orientierungsprojekt/projects/2
 
 Planung der Aufgaben der einzelnen Sprints:
 https://github.com/Franziska-Paetzold/Orientierungsprojekt/projects/1
