@@ -8,6 +8,8 @@ Auf jeden Fall benötigt:
 Vielliecht: 
 - Dehnungssensor um den Tastendruck zu messen
 - Soft Circuit Mini Synth Lara Grant
+- distance sensor/ light intensity sensor 
+-surface capacity sensor 
 
 Könnte das irgendwie nützlich sein?
 - Leitfähigen Faden (https://learn.sparkfun.com/tutorials/lilypad-basics-e-sewing)
