@@ -1,9 +1,12 @@
 # Worst Case
+
+//playable instrument - sound not in focus
 - [ ] Hardware: drei verschiedene Sensoren, die über die Hand gesteuert werden 
 - [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
 - [ ] Software: Skript, dass die Kommunikation zwischen Hardware and MIDI ermöglicht
 
 # Better (/Best) Case
+//playable instrument - sound in focus too
 - [ ] Recherche, welche Sensoren eignen sich am besten um dem Vorbild möglichst nahe zu kommen
 - [ ] min. zwei tastenartige Gebilde
 --> Skalierung spielt keine Rolle
