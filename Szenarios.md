@@ -3,7 +3,7 @@
 - [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
 - [ ] Software: Skript, dass die Kommunikation zwischen Hardware and MIDI ermöglicht
 
-# Better/ Best Case
+# Better (/Best) Case
 - [ ] Recherche, welche Sensoren eignen sich am besten um dem Vorbild möglichst nahe zu kommen
 - [ ] min. zwei tastenartige Gebilde
 --> Skalierung spielt keine Rolle
