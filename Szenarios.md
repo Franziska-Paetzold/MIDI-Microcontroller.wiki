@@ -2,7 +2,9 @@
 
 //playable instrument - sound not in focus
 - x/ y
-
+- Umfang?
+- Nutzbarkeit?
+- wie viele Tasen, wie gut ist es zu bedienen, ...?
 
 - [ ] Hardware: drei verschiedene Sensoren, die über die Hand gesteuert werden 
 - [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
