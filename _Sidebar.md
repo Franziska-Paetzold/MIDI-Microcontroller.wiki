@@ -3,7 +3,7 @@
 
 **Konzept**
 - [Ziel](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
-- [Szenarios (worst and best case)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Szenarios)
+- [Szenarios (worst & best case)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Szenarios)
 - [Zeitplan](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
 - [Sprints](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sprints)
 - [Zeitstrahl](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
