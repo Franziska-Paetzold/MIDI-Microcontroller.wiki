@@ -3,7 +3,7 @@
 - [ ] Werte über zwei Achsen veränderbar
 - [ ] mind. zwei "Tasten"
 * [ ] x - mindestens ein Wert pro "Taste"
-* [ ] z - mindestens ein Werte pro "Taste" 
+* [ ] z (oder y) - mindestens ein Werte pro "Taste" 
 - [ ] monophon
 - [ ] Konzept um physische Werte auf MIDI Kommunikationsprotokoll zu mappen
 - [ ] Software: Skript, dass die Kommunikation zwischen Hardware and MIDI ermöglicht
