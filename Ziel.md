@@ -1,12 +1,3 @@
-Bis Ende März soll mit Hilfe eines Microcontrollers ein Controller gebaut werden, der über verschiedene Steuerelemete Einfluss auf den einen Ton nehmen kann. Daraus einsteht ein elektronisches Instrument, das über MIDI (Musical Instrument Digital Interface) mit einem Synthesizer verbunden werden kann um den Ton wiederzugeben.
-
-
-//instrument between keyboard and carpet (?), its like a piano keyboad but like ...
-// add a first idea diagram to explain 
-// more explicit (nicht nur in weg sondern auch up and down)
-
-
-
-Neben der Entwicklung der Hardwarekomponente muss eine Software gestaltet werden, die die physischen Signale des Microcontrollers für MIDI zugänglich macht. 
-
-
+Bis Ende März soll mit Hilfe eines Microcontrollers ein Controller gebaut werden, der über verschiedene Sensoren Einfluss auf die Status- und Data-Bytes haben, die an MIDI (Musical Instrument Digital Interface) übergeben werden. Insofern MIDI mit einem Synthesizer verbunden wird, kann aus den MIDI-Datein ein Ton erzeugt werden. 
+Der Fokus des Projekts liegt auf der Hardwarekomponente in Kombination mit einem Skript, dass die physischen Werte für MIDI nutzbar macht. 
+Der Kontroller ist einer Klaviatur ähnlich, allerdings soll der Wert des Tastendrucks (y-Achse) veränderbar bleiben und der Wechsel von einer "Taste"  zur nächsten (x-Achse) soll möglichst fließend und nicht schrittweise passieren. (Interpolation soll ermöglicht werden.) Daher sind die "Tasten" keine einzelnen, physischen Gebilde sondern in einer Eneben mit einander verbunden. zur Orientierung für den Benutzer werden die aus der herkömmlichen Klaviatur bekannten Tasten trotzdem gekennzeichnet sein. Ím "Best Case" soll auch die Erweiterung der Einflussnahme auf den Ton über die z-Achse erfolgen. 
