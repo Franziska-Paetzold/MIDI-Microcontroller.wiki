@@ -17,6 +17,9 @@ could work if it would work
 
 --> min. 20 values per key needed, 1mm metal stripe possible?
 
+### Ultraschallsensor HC-SR04 
+... didnt work yet
+
 ## maybe/ plan b/ add ons
 * B19 Potentiometer / Analog Hall
 * B01 Joystick Modul (XY-Achsen)
@@ -34,17 +37,6 @@ could work if it would work
 * B20 Temperatur Sensor Modul - not working with temperature
 * B21 IR LED / Infrarot LED
 * B22 IR Receiver 38KHz / IR Empfanger 38KHz
-
-## don't know
-* B06 Hall TTL Sensor - magnets?
-* B12/B13 Reed Sensor/Magnet Kontakt Sensor  - magnets? serial feadback doesnt work, visual feedback works
-* B18 Light Barrier / Lichtschranke - doesnt work
-___________________________________________________________________________________
-tested with:
-- http://cdn-reichelt.de/documents/datenblatt/A300/4DUINOSENSORKIT.pdf
-- http://www.allnet.de
-
-
 * B23 Shock Sensor / Schocksensor
 * B24 Temperature & Humidity / Temp. & Feuchtigkeit
 * B25 1 Watt LED Module 
@@ -57,7 +49,21 @@ tested with:
 * B33 Gas MQ-2
 * B34 Voltage Regulator linear
 * B35 Voltage Regulator
-* B36 Motion Detection / Bewegungsmelder
 * B37 8 LED PCB / 8-fach LED PCB
 * B38 Temperature I2C / Temperatur I2C Sensor 
 * B39 Vibration Sensor / Vibrations Sensor
+
+## don't know
+* B06 Hall TTL Sensor - magnets?
+* B12/B13 Reed Sensor/Magnet Kontakt Sensor  - magnets? serial feadback doesnt work, visual feedback works
+* B18 Light Barrier / Lichtschranke - doesnt work
+* B36 Motion Detection / Bewegungsmelder
+___________________________________________________________________________________
+tested with:
+- http://cdn-reichelt.de/documents/datenblatt/A300/4DUINOSENSORKIT.pdf
+- http://www.allnet.de
+
+
+
+
+
