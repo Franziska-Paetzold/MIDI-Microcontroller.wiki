@@ -1,9 +1,9 @@
-Am 14.12.2018:
+## Am 14.12.2018:
 - second arduino + usb b cabel 
 - if possible: more wires
 - if possible: resistores
 
-needed in future:
+## needed in future:
 - conductive thread
 - [conductive fabrics](https://www.flickr.com/photos/rachelfreirestudio/34361046452/in/album-72157683449705686/)
 - Velostat
@@ -15,7 +15,7 @@ needed in future:
 
 - _5 Ultraschallsensoren (/20 IR optical detection sensors (+ reciever))_
 
-would be nice to have:
+## would be nice to have:
 - schneidematte
 - longer wires 
 
