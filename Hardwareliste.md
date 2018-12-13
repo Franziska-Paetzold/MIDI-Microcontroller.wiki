@@ -11,7 +11,7 @@ needed in future:
 - Arduino Netzteil 
 -  [conductive rubber cord](https://www.kiwi-electronics.nl/conductive-rubber-cord-stretch-sensor?lang=en&gclid=CjwKCAiAo8jgBRAVEiwAJUXKqJFFNcXWvQpYabd0E8G67IC3pus1vioM0iObqus3zRkq3_UQE5aoiRoC0vIQAvD_BwE)
 - copper or aluminium  foil tape
-_- 5 Ultraschallsensoren_
+- _5 Ultraschallsensoren_
 
 would be nice to have:
 - schneidematte
