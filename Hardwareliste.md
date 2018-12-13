@@ -4,12 +4,12 @@ Am 14.12.2018:
 - if possible: resistores
 
 needed in future:
-(touch sensor)
-(ir optical sensor + reciever/ different sensor)
+* (touch sensor)
+* (ir optical sensor + reciever/ different sensor)
 
-(druck sensoren)
-(metallstreifen + klemmen)
-(dehnungssensor)
+* (druck sensoren)
+* (metallstreifen + klemmen)
+* (dehnungssensor)
 
 would be nice to test:
 - conductive thread
