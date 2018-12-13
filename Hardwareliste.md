@@ -1,24 +1,17 @@
-Auf jeden Fall benötigt:
-- Arduiono
-- Steckbrett/Breadboard
-- Kabel
-- (für den Anfang:) Potentiometer 
-- USB B um Arduino mit PC zu verbinden
+Am 14.12.2018:
+- second arduino + usb b cabel 
+- if possible: more wires
+- if possible: resistores
 
-Vielliecht: 
-- Dehnungssensor um den Tastendruck zu messen
-- Soft Circuit Mini Synth Lara Grant
-- distance sensor/ light intensity sensor 
--surface capacity sensor 
-- braucht es mehrere arduinos?
-- metallstreifen 
-- leitfähriger stoff um die metallstreifen zu überlappen
-- drucksensoren --> con: problem mit dem afbau des interfaces?
-- distanz senoren für y?
+needed in future:
+(touch sensor)
+(ir optical sensor + reciever/ different sensor)
 
-Könnte das irgendwie nützlich sein?
-- Leitfähigen Faden (https://learn.sparkfun.com/tutorials/lilypad-basics-e-sewing)
---> con: funktioniert nur wie ein Kabel
-- Leitfähige Farbe 
---> nur ein Bit
+(druck sensoren)
+(metallstreifen + klemmen)
+(dehnungssensor)
+
+would be nice to test:
+- conductive thread
+- conductive fabrics 
 
