@@ -13,7 +13,7 @@
 -  [conductive rubber cord](https://www.kiwi-electronics.nl/conductive-rubber-cord-stretch-sensor?lang=en&gclid=CjwKCAiAo8jgBRAVEiwAJUXKqJFFNcXWvQpYabd0E8G67IC3pus1vioM0iObqus3zRkq3_UQE5aoiRoC0vIQAvD_BwE)
 - copper or aluminium  foil tape
 - copper wire 1mm (or <1mm)
-- MIDI Out
+- MIDI Out (5 polig din)
 
 - _5 Ultraschallsensoren (/20 IR optical detection sensors (+ reciever))_
 
@@ -26,4 +26,6 @@ _________________________________________
 - lötzinn (0,5-1mm)
 - dritte hand
 - elektronische lötstation
+
+- not sure: ic multiplexer 4051 + sockel
 
