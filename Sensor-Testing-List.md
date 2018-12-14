@@ -1,7 +1,7 @@
 # 40 in 1 Sensorkit for arduino 
 
 ## probably/ could work
-### B04 IR Optical Detection / IRErkennung 
+### B04 IR Optical Detection / IR Erkennung 
 (-) works with a distance of 8 cm (usual key length is about 14 cm)
 (-) mesuares between 0.5/0.6 V - 2.3 V and an error rate of 0.2 
 = 20 Values of 8cm 
