@@ -2,20 +2,20 @@
 
 ## probably/ could work
 ### B04 IR Optical Detection / IR Erkennung 
-(-) works with a distance of 8 cm (usual key length is about 14 cm)
-(-) mesuares between 0.5/0.6 V - 2.3 V and an error rate of 0.2 
+* (-) works with a distance of 8 cm (usual key length is about 14 cm)
+* (-) mesuares between 0.5/0.6 V - 2.3 V and an error rate of 0.2 
 = 20 Values of 8cm 
 
---> with less error rate it could work for Z
+* --> with less error rate it could work for Z
 
---> with a higher measuring range could be X or Y
+* --> with a higher measuring range could be X or Y
 
 ### B08 Touch Sensor
 could work if it would work
 
-(-) 4 (a 0.5 cm) per key (2cm), 2 per finger (1cm)
+* (-) 4 (a 0.5 cm) per key (2cm), 2 per finger (1cm)
 
---> min. 20 values per key needed, 1mm metal stripe possible?
+* --> min. 20 values per key needed, 1mm metal stripe possible?
 
 ### Ultraschallsensor HC-SR04 
 // (5-200 werte auf 20 bis 30 cm)
