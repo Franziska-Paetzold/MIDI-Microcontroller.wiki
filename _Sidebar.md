@@ -12,7 +12,7 @@
 
 **Rechercheergebnisse**
 - [MIDI](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MIDI-Basics)
-- [Weblinks/ Reminder](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Reminder)
+- [Weblinks/Reminder](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Reminder)
 
 **Arbeitsergebnisse**
 - [Arduino Sensoren Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
