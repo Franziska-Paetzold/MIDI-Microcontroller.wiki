@@ -18,7 +18,7 @@ could work if it would work
 --> min. 20 values per key needed, 1mm metal stripe possible?
 
 ### Ultraschallsensor HC-SR04 
-... didnt work yet
+// (5-200 werte auf 20 bis 30 cm)
 
 ## maybe/ plan b/ add ons
 * B19 Potentiometer / Analog Hall
