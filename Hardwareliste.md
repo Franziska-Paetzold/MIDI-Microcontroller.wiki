@@ -21,7 +21,7 @@
 - schneidematte
 - longer wires 
 _________________________________________
-- wire (without ends
+- wire (without endings)
 - schrupfschlauch + heißluftgebläse
 - lötzinn (0,5-1mm)
 - dritte hand
