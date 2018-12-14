@@ -15,7 +15,7 @@
 - copper wire 1mm (or <1mm)
 - MIDI Out (5 polig din)
 
-- _5 Ultraschallsensoren (/20 IR optical detection sensors (+ reciever))_
+- _5 Ultraschallsensoren_
 
 ## would be nice to have:
 - schneidematte
