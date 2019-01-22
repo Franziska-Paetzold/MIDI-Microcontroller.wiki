@@ -1,8 +1,14 @@
+1. hardware list
+2. hardware plan
+(3. hardware prototype)
+(4. final hardware)
+
+# 1. Hardware list
+
 ## Am 14.12.2018:
 - [x] second arduino + usb b cabel 
-- [ ] if possible: more wires
+- [x] if possible: more wires
 - [x] if possible: resistores
-- [ ] another breadboard
 
 ## needed in future:
 - [ ] conductive thread
@@ -20,7 +26,7 @@
 
 ## would be nice to have:
 - [ ] schneidematte
-- [ ] longer wires 
+- [x] longer wires 
 _________________________________________
 - [x] wire (without endings)
 - [ ] schrupfschlauch + heißluftgebläse
@@ -29,4 +35,12 @@ _________________________________________
 - [ ] elektronische lötstation
 
 - [ ] not sure: ic multiplexer 4051 + sockel
+
+# 2. Hardware plan
+![hardware_plan 2](https://user-images.githubusercontent.com/22836416/51562926-477a5e00-1e8b-11e9-8b40-c1d50f39b1d2.png)
+ 
+- fabric is optional for the time being
+- alternative to velostat would be the conductive rubber cords/(distance sonsors - but problamatic with the minimum distance)/ ...?
+
+
 
