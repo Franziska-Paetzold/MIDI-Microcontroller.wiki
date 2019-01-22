@@ -1,7 +1,7 @@
 1. hardware list
 2. hardware plan
-(3. hardware prototype)
-(4. final hardware)
+3. (hardware prototype)
+4. (final hardware)
 
 # 1. Hardware list
 
