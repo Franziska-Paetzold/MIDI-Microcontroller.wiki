@@ -3,6 +3,6 @@
 
 - add after serial interface: (hairless MIDI to Serial) Bridge
 - add: sinus output
-- add: synthesizer (Reaper?)
+- add: DAW/ Sythesizer (either Reaper+Synthesizer or Abelton+Synthesizer, but this would need Max/MSP)
 
 made with draw.io
