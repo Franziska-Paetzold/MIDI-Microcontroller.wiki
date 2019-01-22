@@ -17,7 +17,6 @@
 - [ ] [conductive rubber cord](https://www.kiwi-electronics.nl/conductive-rubber-cord-stretch-sensor?lang=en&gclid=CjwKCAiAo8jgBRAVEiwAJUXKqJFFNcXWvQpYabd0E8G67IC3pus1vioM0iObqus3zRkq3_UQE5aoiRoC0vIQAvD_BwE)
 - [ ] copper or aluminium  foil tape
 - [ ] copper wire 1mm (or <1mm)
-- [ ] MIDI Out (5 polig din)
 - [ ] metal stripes
 
 - [x] _5 Ultraschallsensoren_
@@ -28,7 +27,6 @@
 _________________________________________
 
 - [x] Krokodilklemmen
-- [x] Arduino Netzteil 
 - [x] wire (without endings)
 - [ ] schrupfschlauch + heißluftgebläse
 - [ ] lötzinn (0,5-1mm)
@@ -36,6 +34,11 @@ _________________________________________
 - [ ] elektronische lötstation
 
 - [ ] not sure: ic multiplexer 4051 + sockel
+
+## just needed if I would not use the direct connection (usb b from arduino to usb a to computer)
+
+- [x] Arduino Netzteil 
+- [ ] MIDI Out (5 polig din)
 
 # 2. Hardware plan
 ![hardware_plan 2](https://user-images.githubusercontent.com/22836416/51562926-477a5e00-1e8b-11e9-8b40-c1d50f39b1d2.png)
