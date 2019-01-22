@@ -7,7 +7,7 @@
 - [Zeitplan](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
 - [Sprints](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sprints)
 - [Zeitstrahl](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
-- [Hardwareliste](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardwareliste)
+- [Hardware](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardware)
 - [Systemdiagramm](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Systemdiagramm)
 
 **Rechercheergebnisse**
