@@ -14,16 +14,9 @@ Please find the code in the subgoals folder.
 
 ### Connection 
 
-To connect the serial monitor with Abelton Live, I'm using one out of eleven open source Max-for-Live-tools. The The Arduino Max4Live device connects an Arduino Uno to Live using its serial port via USB and allows access to its analog inputs as well as its digital GPIOs. It's based on an Arduino Sketch called StandardFirmata.ino. Please, finde the whole m4l-repo [here](https://github.com/Ableton/m4l-connection-kit/tree/master/Arduino). (Firmata is a generic protocol for communicating with microcontrollers from software on a host computer. It is intended to work with any host computer software package.)
+To connect the serial monitor with Abelton Live, I'm using one out of eleven open source Max-for-Live-tools. The The Arduino Max4Live device connects an Arduino Uno to Live using its serial port via USB and allows access to its analog inputs as well as its digital GPIOs. It's based on an Arduino Sketch called StandardFirmata.ino. Please, find the whole m4l-repo [here](https://github.com/Ableton/m4l-connection-kit/tree/master/Arduino). (Firmata is a generic protocol for communicating with microcontrollers from software on a host computer. It is intended to work with any host computer software package.)
 
-## Explanations
-
-The ultraonic sensor emits an ultrasound at 40 000 Hz which travels through the air and if there is an object or obstacle on its path It will bounce back to the module. Considering the travel time and the speed of the sound you can calculate the distance. Find more on that and the distance calculation [here](https://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/).
-
-<img src="https://howtomechatronics.com/wp-content/uploads/2015/07/Ultrasonic-Sensor-Diagram.png" alt="Ultrasonic sensor diagram" width="600"/>
-<img src="https://howtomechatronics.com/wp-content/uploads/2015/07/Ultrasonic-Sensor-Equasions.png" alt="Ultrasonic sensor equasions" width="600"/>
-
-[source](https://howtomechatronics.com)
+After loading the M4L device into Live, I assigned the Arduino (COM4), the I/O pins and mapped a task. 
 
 ## Notes on possible problems for future
 - the grove ultrasocnic ranger sensors from seed studio need probably an extra adapter
