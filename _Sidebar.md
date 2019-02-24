@@ -1,19 +1,21 @@
 
 - [Home](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki)
 
-**Konzept**
-- [Ziel](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
+**Concept**
+- [Target](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
 - [Szenarios (worst & best case)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Szenarios)
-- [Zeitplan](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
+- [Schedule](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
 - [Sprints](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sprints)
-- [Zeitstrahl](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
+- [Timeline](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
 - [Hardware](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardware)
 - [Systemdiagramm](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Systemdiagramm)
 
-**Rechercheergebnisse**
+**Researching**
 - [MIDI](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MIDI-Basics)
 - [Weblinks/Reminder](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Reminder)
 - [MPE](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MPE)
 
-**Arbeitsergebnisse**
-- [Arduino Sensoren Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
+**Workflow**
+- [Arduino Sensor Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
+- Notes for subgoals
+  - [1st Subgoal (Arduino to DAW)]()
