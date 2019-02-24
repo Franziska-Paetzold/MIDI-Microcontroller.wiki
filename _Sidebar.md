@@ -18,4 +18,4 @@
 **Workflow**
 - [Arduino Sensor Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
 - Notes for subgoals
-  - [1st Subgoal (Arduino to DAW)]()
+  - [1st Subgoal (Arduino to DAW)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/1st-Subgoal-(Arduino-to-DAW))
