@@ -1,3 +1,10 @@
+Project plan: 
+https://github.com/Franziska-Paetzold/Orientierungsprojekt/projects/3
+
+____________________________________________________
+didn't work: 
+____________________________________________________
+
 Planung der Spints des gesamten Projekts:
 https://github.com/Franziska-Paetzold/Orientierungsprojekt/projects/2
 
