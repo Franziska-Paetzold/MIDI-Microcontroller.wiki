@@ -15,10 +15,16 @@ Please find the code in the subgoals folder.
 Before I used the sensors I tested them with the code to make sure that they work correctly.
 
 ### Connection 
+....
+
+___________________________________________________________
+#### Didn't work for the ultra sonic sensor, first try:
 
 To connect the serial monitor with Abelton Live, I'm using one out of eleven open source Max-for-Live-tools. The Arduino Max4Live device connects an Arduino Uno to Live using its serial port via USB and allows access to its analog inputs as well as its digital GPIOs. It's based on an Arduino Sketch called StandardFirmata.ino. Please, find the whole m4l-repo [here](https://github.com/Ableton/m4l-connection-kit/tree/master/Arduino). (Firmata is a generic protocol for communicating with microcontrollers from software on a host computer. It is intended to work with any host computer software package.)
 
 After loading the M4L device into Live, I assigned the Arduino (COM4), the I/O pins and mapped a task. 
+--> and it didn't work
+____________________________________________________________
 
 ## Notes on possible problems for future
 - the grove ultrasocnic ranger sensors from seed studio need probably an extra adapter
