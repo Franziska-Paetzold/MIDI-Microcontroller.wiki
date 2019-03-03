@@ -15,8 +15,8 @@ Please find the code in the subgoals folder.
 Before I used the sensors I tested them with the code to make sure that they work correctly.
 
 ### Connection 
-....
 
+To connect the serial monitor with Abelton Live, I'm using a Max-for-Live-tool and I modified the Arduino script. To make it work, I followed a [tutorial](https://ask.audio/articles/diy-motion-sensing-device-controller-for-ableton-live-using-arduino-max) by the DJ Joshua Casper.
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
 
