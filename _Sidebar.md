@@ -5,7 +5,6 @@
 - [Target](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
 - [Szenarios (worst & best case)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Szenarios)
 - [Schedule](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
-- [Sprints](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sprints)
 - [Timeline](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
 - [Hardware](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardware)
 - [Systemdiagramm](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Systemdiagramm)
