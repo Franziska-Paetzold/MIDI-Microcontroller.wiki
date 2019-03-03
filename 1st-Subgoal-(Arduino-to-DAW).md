@@ -17,6 +17,10 @@ Before I used the sensors I tested them with the code to make sure that they wor
 ### Connection 
 
 To connect the serial monitor with Abelton Live, I'm using a Max-for-Live-tool and I modified the Arduino script. To make it work, I followed a [tutorial](https://ask.audio/articles/diy-motion-sensing-device-controller-for-ableton-live-using-arduino-max) by the DJ Joshua Casper.
+The new serial output looks like this, please find the code in the folder ultrasonic_m4l:
+<img src="https://user-images.githubusercontent.com/22836416/53699866-f136fe00-3dec-11e9-9eb2-043ddd37651d.png"  alt="serial print out m4l" width="600"/>
+
+To make a communication possible, the Max.API.DeviceParam device will be modified. 
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
 
