@@ -16,8 +16,11 @@ Before I used the sensors I tested them with the code to make sure that they wor
 
 ### Connection 
 
-Back to the roots - more or less. The controller won't be the stand-alone hardware midi controller as expected, but the hardware will control a virtual midi port. In this case it's [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). The [Hairless MIDI to Serial Bridge](http://projectgus.github.io/hairless-midiserial) is a small program that redirects MIDI signals to and from a serial port. I got the tool hints from [this page](https://www.partsnotincluded.com/midi/how-to-send-receive-messages-over-serial/).
+Back to the roots - more or less. The controller won't be the stand-alone hardware midi controller as expected, but the hardware will control a virtual midi port. In this case it's [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). The [Hairless MIDI to Serial Bridge](http://projectgus.github.io/hairless-midiserial) is a small program that redirects MIDI signals to and from a serial port. I got the tool hints from [this page](https://www.partsnotincluded.com/midi/how-to-send-receive-messages-over-serial/). After changing the Baud rate to 9600, I got the "Opening MIDI in port #0" message (marked in pink). 
 
+<img src="https://user-images.githubusercontent.com/22836416/53762524-9ecb0f80-3ec8-11e9-962d-5040eb4da492.png"  alt="loop hairless" width="600"/>
+
+to be continued...
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
 
