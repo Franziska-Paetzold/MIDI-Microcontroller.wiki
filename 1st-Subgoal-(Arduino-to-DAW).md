@@ -28,7 +28,9 @@ To connect the serial monitor with Abelton Live, I'm using one out of eleven ope
 After loading the M4L device into Live, I assigned the Arduino (COM4), the I/O pins and mapped a task. 
 --> and it didn't work
 ____________________________________________________________
-#### second try was another m4l tool, with an ui that I unfortunately didnt undeerstand
+#### second try 
+
+was another m4l tool, with an ui that I unfortunately didnt understand
 ____________________________________________________________
 #### Didn't work because I don't know how to modify the max part, third try:
 
@@ -44,9 +46,19 @@ _________________________________________________________________
 ### DAW
 
 After all the M4L devices failed for me and I've chosen to go with the virtual MIDI port, called testPort at first. In Abletons Live under option > preferences I adapted some settings:
-<img src="https://user-images.githubusercontent.com/22836416/53763447-21ed6500-3ecb-11e9-8af8-60ade86f695b.png"  alt="ableton preferences" width="300"/>
 
-... to be continued.
+<img src="https://user-images.githubusercontent.com/22836416/53763447-21ed6500-3ecb-11e9-8af8-60ade86f695b.png"  alt="ableton preferences" width="400"/>
+
+So, once more I had to work over the Arduino script. First of all, I installed the [Arduino MIDI library](https://github.com/FortySevenEffects/arduino_midi_library) with the help of Arduino's Library Manager.
+
+--> [documentation](http://fortyseveneffects.github.io/arduino_midi_library/)
+
+--> helpful [video series](https://www.youtube.com/playlist?list=PL4_gPbvyebyH2xfPXePHtx8gK5zPBrVkg)
+
+<img src="https://user-images.githubusercontent.com/22836416/53769077-1ace5300-3edb-11e9-92a8-57bbacd0c46c.png"  alt="midi library" width="400"/>
+
+
+Then, I tested the example code, please find it under subgoals > 1 > Arduino > midi_test.
 
 
 ## Notes on possible problems for future
