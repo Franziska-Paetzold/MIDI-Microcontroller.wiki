@@ -35,6 +35,8 @@ The new serial output looks like this, please find the code in the folder ultras
 <img src="https://user-images.githubusercontent.com/22836416/53699866-f136fe00-3dec-11e9-9eb2-043ddd37651d.png"  alt="serial print out m4l" width="600"/>
 
 To make a communication possible, the Max.API.DeviceParam device will be modified. 
+
+... lost some time in understanding max... and especially in finding the patcher mode icon...
 _________________________________________________________________
 
 ## Notes on possible problems for future
