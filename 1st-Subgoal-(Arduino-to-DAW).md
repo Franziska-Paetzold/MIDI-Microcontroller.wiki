@@ -20,7 +20,6 @@ Back to the roots - more or less. The controller won't be the stand-alone hardwa
 
 <img src="https://user-images.githubusercontent.com/22836416/53762524-9ecb0f80-3ec8-11e9-962d-5040eb4da492.png"  alt="loop hairless" width="600"/>
 
-to be continued...
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
 
@@ -41,6 +40,14 @@ To make a communication possible, the Max.API.DeviceParam device will be modifie
 
 ... lost some time in understanding max... and especially in finding the patcher mode icon...
 _________________________________________________________________
+
+### DAW
+
+After all the M4L devices failed for me and I've chosen to go with the virtual MIDI port, called testPort at first. In Abletons Live under option > preferences I adapted some settings:
+<img src="https://user-images.githubusercontent.com/22836416/53763447-21ed6500-3ecb-11e9-8af8-60ade86f695b.png"  alt="ableton preferences" width="300"/>
+
+... to be continued.
+
 
 ## Notes on possible problems for future
 - the grove ultrasocnic ranger sensors from seed studio need probably an extra adapter
