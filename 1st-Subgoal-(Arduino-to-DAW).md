@@ -16,11 +16,7 @@ Before I used the sensors I tested them with the code to make sure that they wor
 
 ### Connection 
 
-To connect the serial monitor with Abelton Live, I'm using a Max-for-Live-tool and I modified the Arduino script. To make it work, I followed a [tutorial](https://ask.audio/articles/diy-motion-sensing-device-controller-for-ableton-live-using-arduino-max) by the DJ Joshua Casper.
-The new serial output looks like this, please find the code in the folder ultrasonic_m4l:
-<img src="https://user-images.githubusercontent.com/22836416/53699866-f136fe00-3dec-11e9-9eb2-043ddd37651d.png"  alt="serial print out m4l" width="600"/>
 
-To make a communication possible, the Max.API.DeviceParam device will be modified. 
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
 
@@ -29,6 +25,14 @@ To connect the serial monitor with Abelton Live, I'm using one out of eleven ope
 After loading the M4L device into Live, I assigned the Arduino (COM4), the I/O pins and mapped a task. 
 --> and it didn't work
 ____________________________________________________________
+#### Didn't work because I don't know how to modify the max part, third try:
+
+To connect the serial monitor with Abelton Live, I'm using a Max-for-Live-tool and I modified the Arduino script. To make it work, I followed a [tutorial](https://ask.audio/articles/diy-motion-sensing-device-controller-for-ableton-live-using-arduino-max) by the DJ Joshua Casper.
+The new serial output looks like this, please find the code in the folder ultrasonic_m4l:
+<img src="https://user-images.githubusercontent.com/22836416/53699866-f136fe00-3dec-11e9-9eb2-043ddd37651d.png"  alt="serial print out m4l" width="600"/>
+
+To make a communication possible, the Max.API.DeviceParam device will be modified. 
+_________________________________________________________________
 
 ## Notes on possible problems for future
 - the grove ultrasocnic ranger sensors from seed studio need probably an extra adapter
