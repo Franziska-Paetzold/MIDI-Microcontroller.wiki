@@ -16,6 +16,7 @@ Before I used the sensors I tested them with the code to make sure that they wor
 
 ### Connection 
 
+Back to the roots - more or less. The controller won't be the stand-alone hardware midi controller as expected, but the hardware will control a virtual midi port. In this case it's [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). The [Hairless MIDI to Serial Bridge](http://projectgus.github.io/hairless-midiserial) is a small program that redirects MIDI signals to and from a serial port. I got the tool hints from [this page](https://www.partsnotincluded.com/midi/how-to-send-receive-messages-over-serial/).
 
 ___________________________________________________________
 #### Didn't work for the ultra sonic sensor, first try:
@@ -24,6 +25,8 @@ To connect the serial monitor with Abelton Live, I'm using one out of eleven ope
 
 After loading the M4L device into Live, I assigned the Arduino (COM4), the I/O pins and mapped a task. 
 --> and it didn't work
+____________________________________________________________
+#### second try was another m4l tool, with an ui that I unfortunately didnt undeerstand
 ____________________________________________________________
 #### Didn't work because I don't know how to modify the max part, third try:
 
