@@ -55,13 +55,13 @@ So, once more I had to work over the Arduino script. First of all, I installed t
 
 --> helpful [video series](https://www.youtube.com/playlist?list=PL4_gPbvyebyH2xfPXePHtx8gK5zPBrVkg)
 
-<img src="https://user-images.githubusercontent.com/22836416/53769077-1ace5300-3edb-11e9-92a8-57bbacd0c46c.png"  alt="midi library" width="400"/>
+<img src="https://user-images.githubusercontent.com/22836416/53769077-1ace5300-3edb-11e9-92a8-57bbacd0c46c.png"  alt="midi library" width="600"/>
 
 
 Then, I tested the example code, please find it under subgoals > 1 > Arduino > midi_test.
 
 
 ## Notes on possible problems for future
-- the grove ultrasocnic ranger sensors from seed studio need probably an extra adapter
+- the grove ultrasonic ranger sensors from seed studio need probably an extra adapter
 - some times measurement issues (no value) --> find out why 
 
