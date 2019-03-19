@@ -17,5 +17,8 @@
 **Workflow**
 - [Arduino Sensor Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
 - Notes for subgoals
-  - [1st Subgoal (Arduino to DAW)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/1st-Subgoal-(Arduino-to-DAW))
-  - [2nd Subgoal](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/2nd-Subgoal)
+  - [1st Subgoal (Physical data to MIDI)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/1st-Subgoal-(Arduino-to-DAW))
+  - [2nd Subgoal] (Hardware to correct physical data/ sensor check) (https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/2nd-Subgoal)
+  - [3rd Subgoal] (Hardware)
+  - [4th Subgoal] (Interpretation of MIDI message)
+  - [5th Subgoal] (MIDI to DAW/syhtesizer)
