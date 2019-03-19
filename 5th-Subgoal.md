@@ -1,0 +1,4 @@
+- print in serial monitor just the data as int
+- so processing can read it 
+- processing does interpolation
+- sends the midi messegaes to daw
