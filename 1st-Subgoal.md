@@ -73,4 +73,4 @@ Edit: What was stupid, because Serial.write sends just a single byte, so I gave 
 Next step is the data processing in Processing. Therefore I added the processing.serial library to the sketch. 
 
 #### Problems
-- why is the sensor  A by default always 0?
+- why is the sensor  A by default always 6?
