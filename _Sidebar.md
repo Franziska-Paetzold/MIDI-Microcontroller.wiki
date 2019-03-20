@@ -16,7 +16,7 @@
 
 **Workflow**
 - Notes for subgoals
-  - [1st Subgoal (Physical data to MIDI)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/1st-Subgoal-(Arduino-to-DAW))
+  - [1st Subgoal (Physical data to MIDI)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/1st-Subgoal)
   - [2nd Subgoal (Hardware to correct physical data/ sensor check)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/2nd-Subgoal)
   - [3rd Subgoal (Hardware)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/3rd-Subgoal-(Hardware))
     - [Arduino Sensor Tests](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Sensor-Testing-List)
