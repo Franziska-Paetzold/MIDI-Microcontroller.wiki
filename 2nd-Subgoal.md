@@ -13,4 +13,8 @@ To do the check, I would recommend putting the controller behind a laptop screen
 
 ## Hardware Update:
 
+To solve the adapter problem with the grove sensor, mentioned in subgoal 1, I just cut it off and added wires.
+
+<img src="https://user-images.githubusercontent.com/22836416/54677158-a1517a00-4b02-11e9-9042-bf4a76b72b84.jpeg" alt="wiring" width="200"/>
+
 Because of the Grove ultrasonic implementation, I could get rid of the white nc/trigger cable for the two Grove sensors.
