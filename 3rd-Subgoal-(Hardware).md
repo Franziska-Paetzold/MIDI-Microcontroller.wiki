@@ -51,6 +51,10 @@ To make it a serious controller I started crafting a case for the sensors. I did
 <img src="https://user-images.githubusercontent.com/22836416/54640408-facc9100-4a8f-11e9-9ea6-4b99fea5b618.jpeg" alt="crafting progress" width="200"/>
 <img src="https://user-images.githubusercontent.com/22836416/54640409-fb652780-4a8f-11e9-895c-33e72459fac8.jpeg" alt="crafting progress" width="200"/>
 
+### extension
+
+Failed to add a crazy push potentiometer.
+
 
 
  
