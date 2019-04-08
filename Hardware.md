@@ -1,16 +1,23 @@
-1. hardware list
-2. hardware plan
-3. (hardware prototype)
-4. (final hardware)
+# Used hardware
 
-# 1. Hardware list
+- [x] Arduino Uno
+- [x] jumper wires
+- [x] even more wires 
+- [x] 5 ultrosonic sensores (2 grove, 3 hc-sr05)
+- [x] (potentiometer)
+- [x] (LCD display)
 
-## Am 14.12.2018:
+- [x] cardboard
+
+# old list, expected hardware 
+### Hardware list
+
+#### Am 14.12.2018:
 - [x] second arduino + usb b cabel 
 - [x] if possible: more wires
 - [x] if possible: resistores
 
-## needed in future:
+#### needed in future:
 - [ ] conductive thread
 - [ ] [conductive fabrics](https://www.flickr.com/photos/rachelfreirestudio/34361046452/in/album-72157683449705686/)
 - [ ] Velostat
@@ -21,7 +28,7 @@
 
 - [x] _5 Ultraschallsensoren_
 
-## would be nice to have:
+#### would be nice to have:
 - [ ] schneidematte
 - [x] longer wires 
 _________________________________________
@@ -35,12 +42,12 @@ _________________________________________
 
 - [ ] not sure: ic multiplexer 4051 + sockel
 
-## just needed if I would not use the direct connection (usb b from arduino to usb a to computer)
+#### just needed if I would not use the direct connection (usb b from arduino to usb a to computer)
 
 - [x] Arduino Netzteil 
 - [ ] MIDI Out (5 polig din)
 
-# 2. Hardware plan
+### 2. Hardware plan
 ![hardware_plan 2](https://user-images.githubusercontent.com/22836416/51562926-477a5e00-1e8b-11e9-8b40-c1d50f39b1d2.png)
  
 - fabric is optional for the time being
