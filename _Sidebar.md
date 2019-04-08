@@ -2,7 +2,7 @@
 - [Home](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki)
 
 **Concept**
-- [Target](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Ziel)
+- [Target](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Target)
 - [Szenarios (worst & best case)](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Szenarios)
 - [Schedule](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
 - [Timeline](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
