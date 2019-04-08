@@ -5,6 +5,9 @@ The controller will similar to a keyboard, but the axes will be used differently
 In the best case, the user gets instead of two axes another axis for controlling. 
 
 
+The inspiration for the project is a fingerboard (https://www.youtube.com/watch?v=HkYVJ_agLko).
+
+
 ##### _German version_
 
 _Bis Ende März 2019 soll mit Hilfe eines Microcontrollers ein Controller gebaut werden, der über verschiedene Sensoren Einfluss auf die Status- und Data-Bytes haben, die an MIDI (Musical Instrument Digital Interface) übergeben werden. Insofern MIDI mit einem Synthesizer verbunden wird, kann aus den MIDI-Datein ein Ton erzeugt werden._
