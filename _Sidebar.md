@@ -7,7 +7,7 @@
 - [Schedule](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitplan)
 - [Timeline](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Zeitstrahl)
 - [Hardware](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Hardware)
-- [Systemdiagramm](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Systemdiagramm)
+- [System diagram](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/System-diagram)
 
 **Researching**
 - [MIDI](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MIDI-Basics)
