@@ -16,7 +16,7 @@
 * [ ] z - min. one value per "key"
 - [x] concept to map physical values to MIDI 
 - [x] Software: script, that communicates between hardware and MIDI 
-- [x] "case for controller
+- [x] case for controller
 ____________________________________________________________________________________
 
 # Features of the current Prototype:
@@ -27,5 +27,5 @@ ________________________________________________________________________________
 - [x] **polyphonic**
 - [x] concept to map physical values to MIDI 
 - [x] Software: script, that communicates between hardware and MIDI 
-
+- [x] case for controller
 
