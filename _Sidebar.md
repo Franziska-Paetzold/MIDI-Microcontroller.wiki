@@ -13,6 +13,7 @@
 - [MIDI](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MIDI-Basics)
 - [Weblinks/Reminder](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/Reminder)
 - [MPE](https://github.com/Franziska-Paetzold/Orientierungsprojekt/wiki/MPE)
+- [Similar projects](https://github.com/Franziska-Paetzold/MIDI-Microcontroller/wiki/Similar-projects)
 
 **Workflow**
 - Notes for subgoals
