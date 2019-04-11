@@ -1,8 +1,3 @@
-
-![systemdiagramm_orientierungsprojekt](https://user-images.githubusercontent.com/22836416/48740633-86f0b800-ec58-11e8-94d8-2d3c0bd1b8b8.png)
-
-- add after serial interface: (hairless MIDI to Serial) Bridge
-- add: sinus output
-- add: DAW/ Sythesizer (either Reaper+Synthesizer or Abelton+Synthesizer, but this would need Max/MSP)
+![Systemdirgramm_Orientierungsprojekt2](https://user-images.githubusercontent.com/22836416/55933778-ced7a200-5c2e-11e9-9953-06a2782f4251.png)
 
 made with draw.io
