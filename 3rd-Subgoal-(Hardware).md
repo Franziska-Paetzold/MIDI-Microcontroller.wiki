@@ -53,8 +53,10 @@ To make it a serious controller I started crafting a case for the sensors. I did
 
 ### extension
 
-Failed to add a crazy push potentiometer.
+Failed to add a crazy push potentiometer, but added a normal potentiometer. Failed after a few days the make the LCD display work. So the current mode is just readable in the processing script. 
 
+# final case
+<img src="https://user-images.githubusercontent.com/22836416/55934653-8e2d5800-5c31-11e9-90b3-31508b09e88a.jpeg" alt="final case" width="400"/>
 
-
+I removed the angle because it felt hard to play for multiple people while testing the prototype. Now the breadboard and the arduino are in the case included too. So the the whole construction is less prone to error. For usabilty reasons I also draw the "keys" for the accord, so the user know easier how to play. 
  
