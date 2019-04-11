@@ -5,8 +5,7 @@
 - [x] even more wires 
 - [x] bread borad
 - [x] 5 ultrosonic sensores (2 grove, 3 hc-sr05)
-- [x] (potentiometer)
-- [x] (LCD display)
+- [x] potentiometer
 
 - [x] cardboard
 
