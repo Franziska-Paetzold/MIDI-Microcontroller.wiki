@@ -65,7 +65,7 @@ Then, I tested the example code, please find it under subgoals > 1 > Arduino > m
 - the grove ultrasonic ranger sensors from seed studio need probably an extra adapter
 - some times measurement issues (no value) --> find out why 
 
-# Physical data
+# Start over
 
 I started over. Again. Because I switched to the interpolation idea, its better to process the data not in the Arduino script, but in a different environment. So, the Arduino script needed to Serial.write() the distance data, and somehow it had to write which sensor triggered that value. So I changed the "indexLetter" from the check script to an index from 1000 to 1004 for each sensor to identify them.
 Edit: What was stupid, because Serial.write sends just a single byte, so I gave them the indexes 200-204 and send distances just between 0-100cm. 
@@ -74,3 +74,9 @@ Next step is the data processing in Processing. Therefore I added the processing
 
 #### Problems
 - why is the sensor  A by default always 6?
+
+# final
+
+Start over. No more index letters. No more borders. Arduino sends all data (first the poti value, then the five distance values) with a slash in between. At the and it sends a line break (\n). So it has a good base to be processed in the next script.
+
+The random default values weren't a  problem any longer after building the final case.
