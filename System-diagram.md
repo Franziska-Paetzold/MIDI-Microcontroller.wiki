@@ -1,3 +1,4 @@
-![Systemdirgramm_Orientierungsprojekt2](https://user-images.githubusercontent.com/22836416/55933778-ced7a200-5c2e-11e9-9953-06a2782f4251.png)
+![Systemdirgramm_Orientierungsprojekt2 (2)](https://user-images.githubusercontent.com/22836416/56012646-b67a8c80-5ced-11e9-8594-87a1c41286ac.png)
+
 
 made with draw.io
