@@ -9,7 +9,7 @@
 
 # Better (/Best) Case
 - [ ] modify sound via three axes 
-- [ ] up to twelf "keys"
+- [ ] up to twelve "keys"
 - [x] monophonic 
 * [x] x - min. one value per "key"
 * [x] y - min. one value per "key"
